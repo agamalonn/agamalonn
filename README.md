@@ -40,7 +40,7 @@ I'm **Agam**, a Computer Science and Mathematics student at Tel Aviv University.
 
 `Next.js 14` `TypeScript` `Prisma` `SQLite` `Tailwind` `Claude API`
 
-### [SkillProof](https://github.com/agamalonn/SkillProof)
+### [SkillProof](https://github.com/agamalonn/SkillProof) · [Live demo](https://skillproof-nine.vercel.app)
 **Realistic GitHub missions for junior developers.** Candidates pick a practical mission, submit pull request proof and track it in a portfolio style workspace.
 
 - Real accounts with `scrypt` password hashing and HttpOnly cookie sessions
